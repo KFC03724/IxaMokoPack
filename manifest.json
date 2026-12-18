@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "IxaMoko",
   "author": "hoge",
-  "version": "10.32.202612.1",
-  "description": "Tool of Sengoku-ixa(2026/12/07)",
+  "version": "10.32.202612.2",
+  "description": "Tool of Sengoku-ixa(2026/12/19)",
   "permissions": [
     "contextMenus",
     "tabs"
