@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name IxaMokoLogin
 // @description 戦国IXA用ツール ログイン
-// @version 10.32.202612.2
+// @version 10.32.202612.3
 // @namespace hoge
 // @author nameless
 // @include https://*.sengokuixa.jp/world/*
